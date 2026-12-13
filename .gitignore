@@ -1,0 +1,34 @@
+# Unity generated folders (rebuilt automatically when the project opens)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Builds (the APK goes to GitHub Releases, not into the code)
+/[Bb]uild/
+/[Bb]uilds/
+*.apk
+*.aab
+
+# Test screenshots
+/Screenshots/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+
+# OS files
+.DS_Store
+Thumbs.db
